@@ -1,5 +1,9 @@
 # Hosting: GitHub Pages (frontend) + GCP free tier (backend)
 
+> **No longer in use.** RideMergeBuddy is discontinued and offline. The two
+> workflows described below, `pages.yml` and `deploy.yml`, were removed so
+> that no push can bring the site or the VM back; they are in the git history.
+
 Two independently-deployed pieces on two origins, both driven by GitHub
 Actions once set up:
 

@@ -4,8 +4,10 @@
 
 Strava has restricted API access to subscription accounts only. Without a
 Strava subscription this app can no longer authenticate or read activities
-at all, so it is no longer usable. Development has stopped and the hosted
-infrastructure (backend VM, DNS, API keys) has been torn down.
+at all, so it is no longer usable. Development has stopped, the hosted
+infrastructure (backend VM, DNS, API keys) has been torn down and the
+website has been taken offline. Nothing is deployed from this repository
+any more.
 ====
 
 This is a Spring Boot Groovy App with Angular Frontend that displays Strava activities and enables you to merge activites into a new one.
@@ -23,8 +25,6 @@ image::docs/table.gif[]
 You can select multiple rows/activities with the checkboxes at the left side. Whenever you have 2 or more activities selected, the `merge` button will become active. Clicking on `merge` might take some seconds (~8s) before the table is reloaded and shows the new activity. Merged activities get a noticeable pink border.
 
 image::docs/merge.gif[]
-
-It is deployed to Google Cloud and can be accessed over http://activity-merger.ddns.net
 
 = Setup
 
